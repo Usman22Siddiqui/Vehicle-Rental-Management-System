@@ -20,6 +20,10 @@ client/dist/
 .DS_Store
 Thumbs.db
 
+# Database
+*.sqlite
+database.sqlite
+
 # Logs
 *.log
 npm-debug.log*
