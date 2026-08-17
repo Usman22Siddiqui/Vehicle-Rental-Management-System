@@ -1,6 +1,7 @@
 import { Link, useNavigate } from 'react-router-dom';
 import { useAuth } from '../context/AuthContext';
 import { useState } from 'react';
+import { IconCar } from './Icons';
 
 export default function Navbar() {
   const { user, logout, isAuthenticated } = useAuth();
@@ -34,8 +35,10 @@ export default function Navbar() {
             width: 40, height: 40, borderRadius: 12,
             background: 'var(--gradient-primary)',
             display: 'flex', alignItems: 'center', justifyContent: 'center',
-            fontSize: '1.2rem', boxShadow: 'var(--shadow-glow-blue)',
-          }}>🚗</div>
+            boxShadow: 'var(--shadow-glow-blue)', color: '#fff'
+          }}>
+            <IconCar size={20} color="#ffffff" />
+          </div>
           <span style={{
             fontSize: '1.25rem', fontWeight: 800,
             background: 'var(--gradient-primary)',

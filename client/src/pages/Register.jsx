@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { useAuth } from '../context/AuthContext';
+import { IconUser } from '../components/Icons';
 
 export default function Register() {
   const [name, setName] = useState('');
@@ -72,9 +73,11 @@ export default function Register() {
             width: 56, height: 56, borderRadius: 16,
             background: 'var(--gradient-secondary)',
             display: 'flex', alignItems: 'center', justifyContent: 'center',
-            fontSize: '1.5rem', margin: '0 auto 16px',
-            boxShadow: 'var(--shadow-glow-blue)',
-          }}>🚀</div>
+            margin: '0 auto 16px',
+            boxShadow: 'var(--shadow-glow-blue)', color: '#ffffff'
+          }}>
+            <IconUser size={24} color="#ffffff" />
+          </div>
           <h1 style={{ fontSize: '1.75rem', fontWeight: 800, marginBottom: 4 }}>Create Account</h1>
           <p style={{ color: 'var(--color-text-muted)', fontSize: '0.9rem' }}>Join as a customer to start renting</p>
         </div>

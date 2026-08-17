@@ -2,6 +2,7 @@ import { useState, useEffect } from 'react';
 import { dashboardService } from '../../services/services';
 import StatCard from '../../components/StatCard';
 import { LoadingSpinner } from '../../components/UIComponents';
+import { IconCar, IconClock, IconCheckCircle, IconClipboard } from '../../components/Icons';
 
 export default function ManagerOverview() {
   const [stats, setStats] = useState(null);
@@ -21,10 +22,10 @@ export default function ManagerOverview() {
         <p className="page-subtitle">Overview of your fleet</p>
       </div>
       <div className="grid-4">
-        <StatCard title="My Vehicles" value={stats?.ownVehicles || 0} icon="🚗" gradient="var(--gradient-primary)" />
-        <StatCard title="Pending Requests" value={stats?.pendingRequests || 0} icon="⏳" gradient="var(--gradient-danger)" subtitle="On your vehicles" />
-        <StatCard title="Approved Rentals" value={stats?.approvedRequests || 0} icon="✅" gradient="var(--gradient-success)" />
-        <StatCard title="Total Requests" value={stats?.totalRequests || 0} icon="📋" gradient="var(--gradient-secondary)" />
+        <StatCard title="My Vehicles" value={stats?.ownVehicles || 0} icon={<IconCar size={24} color="#fff" />} gradient="var(--gradient-primary)" />
+        <StatCard title="Pending Requests" value={stats?.pendingRequests || 0} icon={<IconClock size={24} color="#fff" />} gradient="var(--gradient-danger)" subtitle="On your vehicles" />
+        <StatCard title="Approved Rentals" value={stats?.approvedRequests || 0} icon={<IconCheckCircle size={24} color="#fff" />} gradient="var(--gradient-success)" />
+        <StatCard title="Total Requests" value={stats?.totalRequests || 0} icon={<IconClipboard size={24} color="#fff" />} gradient="var(--gradient-secondary)" />
       </div>
     </div>
   );

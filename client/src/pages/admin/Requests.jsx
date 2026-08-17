@@ -1,6 +1,7 @@
 import { useState, useEffect } from 'react';
 import { requestsService } from '../../services/services';
 import { LoadingSpinner, EmptyState, ErrorState, StatusBadge, Pagination } from '../../components/UIComponents';
+import { IconClipboard } from '../../components/Icons';
 
 export default function AdminRequests() {
   const [requests, setRequests] = useState([]);
@@ -51,7 +52,7 @@ export default function AdminRequests() {
       <div className="card" style={{ padding: 0, overflow: 'hidden' }}>
         {error ? <ErrorState message={error} onRetry={fetchRequests} /> :
          loading ? <LoadingSpinner /> :
-         requests.length === 0 ? <EmptyState icon="📋" title="No requests found" /> : (
+         requests.length === 0 ? <EmptyState icon={<IconClipboard size={48} color="var(--color-text-muted)" />} title="No requests found" /> : (
           <div style={{ overflowX: 'auto' }}>
             <table className="data-table">
               <thead><tr><th>Customer</th><th>Vehicle</th><th>Start</th><th>End</th><th>Status</th><th>Submitted</th><th>Actions</th></tr></thead>
@@ -69,11 +70,11 @@ export default function AdminRequests() {
                         <div style={{ display: 'flex', gap: 6 }}>
                           <button className="btn btn-success btn-sm" disabled={actionLoading === req.id}
                             onClick={() => handleAction(req.id, 'approve')}>
-                            {actionLoading === req.id ? '...' : '✓ Approve'}
+                            {actionLoading === req.id ? '...' : 'Approve'}
                           </button>
                           <button className="btn btn-danger btn-sm" disabled={actionLoading === req.id}
                             onClick={() => handleAction(req.id, 'reject')}>
-                            {actionLoading === req.id ? '...' : '✗ Reject'}
+                            {actionLoading === req.id ? '...' : 'Reject'}
                           </button>
                         </div>
                       )}

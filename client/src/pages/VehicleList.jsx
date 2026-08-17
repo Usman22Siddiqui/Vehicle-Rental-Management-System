@@ -3,6 +3,7 @@ import { vehiclesService, categoriesService } from '../services/services';
 import VehicleCard from '../components/VehicleCard';
 import { LoadingSpinner, EmptyState, ErrorState, Pagination } from '../components/UIComponents';
 import { useDebounce } from '../hooks/useDebounce';
+import { IconSearch, IconCar } from '../components/Icons';
 
 export default function VehicleList() {
   const [vehicles, setVehicles] = useState([]);
@@ -76,8 +77,10 @@ export default function VehicleList() {
           <div style={{ flex: '1 1 250px', position: 'relative' }}>
             <span style={{
               position: 'absolute', left: 14, top: '50%', transform: 'translateY(-50%)',
-              color: 'var(--color-text-muted)', fontSize: '0.9rem',
-            }}>🔍</span>
+              color: 'var(--color-text-muted)', display: 'flex', alignItems: 'center'
+            }}>
+              <IconSearch size={16} />
+            </span>
             <input
               type="text"
               className="form-input"
@@ -122,7 +125,7 @@ export default function VehicleList() {
             ))}
           </div>
         ) : vehicles.length === 0 ? (
-          <EmptyState icon="🚗" title="No vehicles found" message="Try adjusting your filters or search query." />
+          <EmptyState icon={<IconCar size={48} color="var(--color-text-muted)" />} title="No vehicles found" message="Try adjusting your filters or search query." />
         ) : (
           <>
             <p style={{ color: 'var(--color-text-muted)', marginBottom: 20, fontSize: '0.9rem' }}>

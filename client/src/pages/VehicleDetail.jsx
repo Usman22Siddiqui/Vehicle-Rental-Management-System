@@ -3,6 +3,7 @@ import { useParams, useNavigate } from 'react-router-dom';
 import { vehiclesService, requestsService } from '../services/services';
 import { useAuth } from '../context/AuthContext';
 import { LoadingSpinner, ErrorState } from '../components/UIComponents';
+import { IconGear, IconFuel, IconTag, IconUser } from '../components/Icons';
 
 const API_URL = 'http://localhost:5000';
 
@@ -111,13 +112,13 @@ export default function VehicleDetail() {
               marginBottom: 32,
             }}>
               {[
-                { label: 'Transmission', value: vehicle.transmission, icon: '⚙️' },
-                { label: 'Fuel Type', value: vehicle.fuelType, icon: '⛽' },
-                { label: 'Category', value: vehicle.Category?.name, icon: '🏷️' },
-                { label: 'Manager', value: vehicle.manager?.name, icon: '👤' },
+                { label: 'Transmission', value: vehicle.transmission, icon: <IconGear size={22} color="var(--color-accent-blue)" /> },
+                { label: 'Fuel Type', value: vehicle.fuelType, icon: <IconFuel size={22} color="var(--color-accent-violet)" /> },
+                { label: 'Category', value: vehicle.Category?.name, icon: <IconTag size={22} color="var(--color-accent-emerald)" /> },
+                { label: 'Manager', value: vehicle.manager?.name, icon: <IconUser size={22} color="var(--color-accent-cyan)" /> },
               ].map((spec, i) => (
                 <div key={i} className="glass-card" style={{ padding: 16, textAlign: 'center' }}>
-                  <div style={{ fontSize: '1.5rem', marginBottom: 8 }}>{spec.icon}</div>
+                  <div style={{ display: 'flex', justifyContent: 'center', marginBottom: 8 }}>{spec.icon}</div>
                   <p style={{ fontSize: '0.75rem', color: 'var(--color-text-muted)', textTransform: 'uppercase', letterSpacing: 0.5 }}>{spec.label}</p>
                   <p style={{ fontSize: '0.95rem', fontWeight: 600, textTransform: 'capitalize', marginTop: 4 }}>{spec.value || 'N/A'}</p>
                 </div>

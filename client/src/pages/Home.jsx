@@ -2,6 +2,7 @@ import { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import VehicleCard from '../components/VehicleCard';
 import { vehiclesService } from '../services/services';
+import { IconShield, IconZap, IconStar } from '../components/Icons';
 
 export default function Home() {
   const [vehicles, setVehicles] = useState([]);
@@ -44,7 +45,7 @@ export default function Home() {
               fontSize: '0.8rem', fontWeight: 600, color: 'var(--color-accent-blue)',
               marginBottom: 24,
             }}>
-              ✨ Premium Vehicle Rental Platform
+              PREMIUM VEHICLE RENTAL PLATFORM
             </div>
 
             <h1 className="animate-fade-in-up" style={{
@@ -146,13 +147,13 @@ export default function Home() {
         <div className="page-container">
           <div className="grid-3">
             {[
-              { icon: '🔒', title: 'Secure Booking', desc: 'JWT-authenticated platform with role-based access ensuring your data is always safe.' },
-              { icon: '⚡', title: 'Instant Approval', desc: 'Quick rental request processing with real-time status updates and notifications.' },
-              { icon: '🌟', title: 'Premium Fleet', desc: 'Curated selection of luxury, sports, and electric vehicles maintained to the highest standards.' },
+              { icon: <IconShield size={32} color="var(--color-accent-blue)" />, title: 'Secure Booking', desc: 'JWT-authenticated platform with role-based access ensuring your data is always safe.' },
+              { icon: <IconZap size={32} color="var(--color-accent-violet)" />, title: 'Instant Approval', desc: 'Quick rental request processing with real-time status updates and notifications.' },
+              { icon: <IconStar size={32} color="var(--color-accent-emerald)" />, title: 'Premium Fleet', desc: 'Curated selection of luxury, sports, and electric vehicles maintained to the highest standards.' },
             ].map((feature, i) => (
               <div key={i} className="glass-card animate-fade-in-up" style={{ textAlign: 'center', padding: 32 }}>
                 <div style={{
-                  fontSize: '2.5rem', marginBottom: 16,
+                  display: 'flex', justifyContent: 'center', marginBottom: 16,
                   animation: 'float 3s ease-in-out infinite',
                   animationDelay: `${i * 0.5}s`,
                 }}>{feature.icon}</div>

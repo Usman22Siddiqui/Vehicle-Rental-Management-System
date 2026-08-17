@@ -1,6 +1,7 @@
 import { useState, useEffect } from 'react';
 import { vehiclesService, categoriesService } from '../../services/services';
 import { LoadingSpinner, EmptyState, ErrorState, Pagination } from '../../components/UIComponents';
+import { IconCar } from '../../components/Icons';
 
 const API_URL = 'http://localhost:5000';
 
@@ -78,7 +79,7 @@ export default function ManagerVehicles() {
       <div className="card" style={{ padding: 0, overflow: 'hidden' }}>
         {error ? <ErrorState message={error} onRetry={fetchVehicles} /> :
          loading ? <LoadingSpinner /> :
-         vehicles.length === 0 ? <EmptyState icon="🚗" title="No vehicles yet" message="Add your first vehicle to start receiving rental requests." /> : (
+         vehicles.length === 0 ? <EmptyState icon={<IconCar size={48} color="var(--color-text-muted)" />} title="No vehicles yet" message="Add your first vehicle to start receiving rental requests." /> : (
           <div style={{ overflowX: 'auto' }}>
             <table className="data-table">
               <thead><tr><th>Image</th><th>Name</th><th>Brand/Model</th><th>Price/Day</th><th>Status</th><th>Actions</th></tr></thead>

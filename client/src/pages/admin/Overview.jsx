@@ -2,6 +2,7 @@ import { useState, useEffect } from 'react';
 import { dashboardService, requestsService } from '../../services/services';
 import StatCard from '../../components/StatCard';
 import { LoadingSpinner, StatusBadge } from '../../components/UIComponents';
+import { IconUsers, IconCar, IconClock, IconCheckCircle } from '../../components/Icons';
 
 export default function AdminOverview() {
   const [stats, setStats] = useState(null);
@@ -30,10 +31,10 @@ export default function AdminOverview() {
 
       {/* Stats Grid */}
       <div className="grid-4" style={{ marginBottom: 40 }}>
-        <StatCard title="Total Users" value={stats?.totalUsers || 0} icon="👥" gradient="var(--gradient-primary)" subtitle={`${stats?.totalCustomers || 0} customers, ${stats?.totalManagers || 0} managers`} />
-        <StatCard title="Total Vehicles" value={stats?.totalVehicles || 0} icon="🚗" gradient="var(--gradient-secondary)" />
-        <StatCard title="Pending Requests" value={stats?.pendingRequests || 0} icon="⏳" gradient="var(--gradient-danger)" subtitle="Awaiting your review" />
-        <StatCard title="Approved (Month)" value={stats?.approvedThisMonth || 0} icon="✅" gradient="var(--gradient-success)" />
+        <StatCard title="Total Users" value={stats?.totalUsers || 0} icon={<IconUsers size={24} color="#fff" />} gradient="var(--gradient-primary)" subtitle={`${stats?.totalCustomers || 0} customers, ${stats?.totalManagers || 0} managers`} />
+        <StatCard title="Total Vehicles" value={stats?.totalVehicles || 0} icon={<IconCar size={24} color="#fff" />} gradient="var(--gradient-secondary)" />
+        <StatCard title="Pending Requests" value={stats?.pendingRequests || 0} icon={<IconClock size={24} color="#fff" />} gradient="var(--gradient-danger)" subtitle="Awaiting your review" />
+        <StatCard title="Approved (Month)" value={stats?.approvedThisMonth || 0} icon={<IconCheckCircle size={24} color="#fff" />} gradient="var(--gradient-success)" />
       </div>
 
       {/* Recent Requests */}

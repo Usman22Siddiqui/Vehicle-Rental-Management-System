@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom';
+import { IconFuel, IconGear } from './Icons';
 
 const API_URL = 'http://localhost:5000';
 
@@ -77,18 +78,20 @@ export default function VehicleCard({ vehicle }) {
           {/* Specs */}
           <div style={{ display: 'flex', gap: 12, marginBottom: 16, flexWrap: 'wrap' }}>
             <span style={{
+              display: 'inline-flex', alignItems: 'center', gap: 6,
               padding: '4px 10px', borderRadius: 'var(--radius-sm)',
               background: 'var(--color-bg-glass)', border: '1px solid var(--color-border)',
               fontSize: '0.75rem', color: 'var(--color-text-secondary)', textTransform: 'capitalize',
             }}>
-              ⚡ {vehicle.fuelType}
+              <IconFuel size={14} /> {vehicle.fuelType}
             </span>
             <span style={{
+              display: 'inline-flex', alignItems: 'center', gap: 6,
               padding: '4px 10px', borderRadius: 'var(--radius-sm)',
               background: 'var(--color-bg-glass)', border: '1px solid var(--color-border)',
               fontSize: '0.75rem', color: 'var(--color-text-secondary)', textTransform: 'capitalize',
             }}>
-              ⚙️ {vehicle.transmission}
+              <IconGear size={14} /> {vehicle.transmission}
             </span>
           </div>
 

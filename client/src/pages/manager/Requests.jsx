@@ -1,6 +1,7 @@
 import { useState, useEffect } from 'react';
 import { requestsService } from '../../services/services';
 import { LoadingSpinner, EmptyState, ErrorState, StatusBadge, Pagination } from '../../components/UIComponents';
+import { IconClipboard } from '../../components/Icons';
 
 export default function ManagerRequests() {
   const [requests, setRequests] = useState([]);
@@ -31,7 +32,7 @@ export default function ManagerRequests() {
       <div className="card" style={{ padding: 0, overflow: 'hidden' }}>
         {error ? <ErrorState message={error} onRetry={fetchRequests} /> :
          loading ? <LoadingSpinner /> :
-         requests.length === 0 ? <EmptyState icon="📋" title="No requests yet" message="When customers request your vehicles, they'll appear here." /> : (
+         requests.length === 0 ? <EmptyState icon={<IconClipboard size={48} color="var(--color-text-muted)" />} title="No requests yet" message="When customers request your vehicles, they'll appear here." /> : (
           <div style={{ overflowX: 'auto' }}>
             <table className="data-table">
               <thead><tr><th>Customer</th><th>Vehicle</th><th>Start</th><th>End</th><th>Status</th><th>Date</th></tr></thead>

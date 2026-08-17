@@ -2,6 +2,7 @@ import { useState, useEffect } from 'react';
 import { requestsService } from '../../services/services';
 import { LoadingSpinner, EmptyState, ErrorState, StatusBadge, Pagination } from '../../components/UIComponents';
 import { Link } from 'react-router-dom';
+import { IconCar } from '../../components/Icons';
 
 export default function CustomerRequests() {
   const [requests, setRequests] = useState([]);
@@ -32,7 +33,7 @@ export default function CustomerRequests() {
       <div className="card" style={{ padding: 0, overflow: 'hidden' }}>
         {error ? <ErrorState message={error} onRetry={fetchRequests} /> :
          loading ? <LoadingSpinner /> :
-         requests.length === 0 ? <EmptyState icon="🚗" title="No requests yet" message="Browse our vehicles and submit your first rental request!" /> : (
+         requests.length === 0 ? <EmptyState icon={<IconCar size={48} color="var(--color-text-muted)" />} title="No requests yet" message="Browse our vehicles and submit your first rental request!" /> : (
           <div style={{ overflowX: 'auto' }}>
             <table className="data-table">
               <thead><tr><th>Vehicle</th><th>Category</th><th>Start</th><th>End</th><th>Price/Day</th><th>Status</th><th>Submitted</th></tr></thead>

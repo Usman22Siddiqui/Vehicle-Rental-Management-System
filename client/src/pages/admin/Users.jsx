@@ -1,6 +1,7 @@
 import { useState, useEffect } from 'react';
 import { usersService } from '../../services/services';
 import { LoadingSpinner, EmptyState, ErrorState, Pagination } from '../../components/UIComponents';
+import { IconUsers } from '../../components/Icons';
 
 export default function AdminUsers() {
   const [users, setUsers] = useState([]);
@@ -74,7 +75,7 @@ export default function AdminUsers() {
       <div className="card" style={{ padding: 0, overflow: 'hidden' }}>
         {error ? <ErrorState message={error} onRetry={fetchUsers} /> :
          loading ? <LoadingSpinner /> :
-         users.length === 0 ? <EmptyState icon="👥" title="No users found" /> : (
+         users.length === 0 ? <EmptyState icon={<IconUsers size={48} color="var(--color-text-muted)" />} title="No users found" /> : (
           <div style={{ overflowX: 'auto' }}>
             <table className="data-table">
               <thead><tr><th>Name</th><th>Email</th><th>Role</th><th>Joined</th><th>Actions</th></tr></thead>

@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { useAuth } from '../context/AuthContext';
+import { IconKey } from '../components/Icons';
 
 export default function Login() {
   const [email, setEmail] = useState('');
@@ -67,9 +68,11 @@ export default function Login() {
             width: 56, height: 56, borderRadius: 16,
             background: 'var(--gradient-primary)',
             display: 'flex', alignItems: 'center', justifyContent: 'center',
-            fontSize: '1.5rem', margin: '0 auto 16px',
-            boxShadow: 'var(--shadow-glow-blue)',
-          }}>🔑</div>
+            margin: '0 auto 16px',
+            boxShadow: 'var(--shadow-glow-blue)', color: '#ffffff'
+          }}>
+            <IconKey size={24} color="#ffffff" />
+          </div>
           <h1 style={{ fontSize: '1.75rem', fontWeight: 800, marginBottom: 4 }}>Welcome Back</h1>
           <p style={{ color: 'var(--color-text-muted)', fontSize: '0.9rem' }}>Sign in to your account</p>
         </div>

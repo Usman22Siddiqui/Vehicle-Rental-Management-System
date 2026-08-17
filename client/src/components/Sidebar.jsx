@@ -1,23 +1,24 @@
 import { NavLink, useLocation } from 'react-router-dom';
 import { useState } from 'react';
 import { useAuth } from '../context/AuthContext';
+import { IconDashboard, IconUsers, IconCar, IconClipboard, IconSearch, IconGlobe } from './Icons';
 
 const menuItems = {
   admin: [
-    { path: '/dashboard/admin', label: 'Overview', icon: '📊' },
-    { path: '/dashboard/admin/users', label: 'Users', icon: '👥' },
-    { path: '/dashboard/admin/vehicles', label: 'Vehicles', icon: '🚗' },
-    { path: '/dashboard/admin/requests', label: 'Requests', icon: '📋' },
+    { path: '/dashboard/admin', label: 'Overview', icon: <IconDashboard /> },
+    { path: '/dashboard/admin/users', label: 'Users', icon: <IconUsers /> },
+    { path: '/dashboard/admin/vehicles', label: 'Vehicles', icon: <IconCar /> },
+    { path: '/dashboard/admin/requests', label: 'Requests', icon: <IconClipboard /> },
   ],
   manager: [
-    { path: '/dashboard/manager', label: 'Overview', icon: '📊' },
-    { path: '/dashboard/manager/vehicles', label: 'My Vehicles', icon: '🚗' },
-    { path: '/dashboard/manager/requests', label: 'Requests', icon: '📋' },
+    { path: '/dashboard/manager', label: 'Overview', icon: <IconDashboard /> },
+    { path: '/dashboard/manager/vehicles', label: 'My Vehicles', icon: <IconCar /> },
+    { path: '/dashboard/manager/requests', label: 'Requests', icon: <IconClipboard /> },
   ],
   customer: [
-    { path: '/dashboard/customer', label: 'Overview', icon: '📊' },
-    { path: '/dashboard/customer/requests', label: 'My Requests', icon: '📋' },
-    { path: '/dashboard/customer/browse', label: 'Browse', icon: '🔍' },
+    { path: '/dashboard/customer', label: 'Overview', icon: <IconDashboard /> },
+    { path: '/dashboard/customer/requests', label: 'My Requests', icon: <IconClipboard /> },
+    { path: '/dashboard/customer/browse', label: 'Browse', icon: <IconSearch /> },
   ],
 };
 
@@ -98,7 +99,7 @@ export default function Sidebar() {
                   fontSize: '0.9rem', fontWeight: isActive ? 600 : 400,
                 }}
               >
-                <span style={{ fontSize: '1.1rem' }}>{item.icon}</span>
+                <span style={{ display: 'flex', alignItems: 'center' }}>{item.icon}</span>
                 {!collapsed && <span>{item.label}</span>}
               </NavLink>
             );
@@ -121,7 +122,7 @@ export default function Sidebar() {
               transition: 'all var(--transition-fast)',
             }}
           >
-            <span>🌐</span>
+            <IconGlobe size={18} />
             {!collapsed && <span>Public Site</span>}
           </NavLink>
         </div>

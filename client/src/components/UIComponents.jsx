@@ -1,3 +1,5 @@
+import { IconFolderOff, IconAlertTriangle } from './Icons';
+
 export function LoadingSpinner({ text = 'Loading...' }) {
   return (
     <div style={{
@@ -16,13 +18,15 @@ export function LoadingSpinner({ text = 'Loading...' }) {
   );
 }
 
-export function EmptyState({ icon = '📭', title = 'No data found', message = 'There are no items to display.' }) {
+export function EmptyState({ icon, title = 'No data found', message = 'There are no items to display.' }) {
   return (
     <div className="animate-fade-in" style={{
       display: 'flex', flexDirection: 'column', alignItems: 'center',
       justifyContent: 'center', padding: 60, gap: 12, textAlign: 'center',
     }}>
-      <div style={{ fontSize: '3rem', animation: 'float 3s ease-in-out infinite' }}>{icon}</div>
+      <div style={{ display: 'flex', justifyContent: 'center', opacity: 0.6, marginBottom: 8 }}>
+        {icon || <IconFolderOff size={48} color="var(--color-text-muted)" />}
+      </div>
       <h3 style={{ fontSize: '1.2rem', fontWeight: 600, color: 'var(--color-text-primary)' }}>{title}</h3>
       <p style={{ color: 'var(--color-text-muted)', fontSize: '0.9rem', maxWidth: 400 }}>{message}</p>
     </div>
@@ -35,7 +39,9 @@ export function ErrorState({ message = 'Something went wrong', onRetry }) {
       display: 'flex', flexDirection: 'column', alignItems: 'center',
       justifyContent: 'center', padding: 60, gap: 12, textAlign: 'center',
     }}>
-      <div style={{ fontSize: '3rem' }}>⚠️</div>
+      <div style={{ display: 'flex', justifyContent: 'center', marginBottom: 8 }}>
+        <IconAlertTriangle size={48} color="var(--color-accent-rose)" />
+      </div>
       <h3 style={{ fontSize: '1.2rem', fontWeight: 600, color: 'var(--color-accent-rose)' }}>Error</h3>
       <p style={{ color: 'var(--color-text-muted)', fontSize: '0.9rem', maxWidth: 400 }}>{message}</p>
       {onRetry && (
