@@ -1,0 +1,118 @@
+{
+  "_type": "Project",
+  "_id": "AAAAA91F7005F3B7B4E9395",
+  "name": "12 Folder Structure",
+  "ownedElements": [
+    {
+      "_type": "UMLModel",
+      "_id": "AAAAAA1B0C4D4F0D847F68A",
+      "_parent": {
+        "$ref": "AAAAA91F7005F3B7B4E9395"
+      },
+      "name": "Model",
+      "ownedElements": [
+        {
+          "_type": "UMLPackage",
+          "_id": "AAAAA3760008F9B344A2482",
+          "name": "server/",
+          "ownedElements": [
+            {
+              "_type": "UMLPackage",
+              "_id": "AAAAA8213711FEACE4555A8",
+              "name": "config/"
+            },
+            {
+              "_type": "UMLPackage",
+              "_id": "AAAAAA6B686030330479EA6",
+              "name": "models/"
+            },
+            {
+              "_type": "UMLPackage",
+              "_id": "AAAAAA10B043BB7BC401988",
+              "name": "seeders/"
+            },
+            {
+              "_type": "UMLPackage",
+              "_id": "AAAAAA4F8420A3F4347C2A2",
+              "name": "routes/"
+            },
+            {
+              "_type": "UMLPackage",
+              "_id": "AAAAAB6DB8630F8DB4DB1BE",
+              "name": "controllers/"
+            },
+            {
+              "_type": "UMLPackage",
+              "_id": "AAAAA8D6C42CE6AC6481D9B",
+              "name": "middleware/"
+            },
+            {
+              "_type": "UMLPackage",
+              "_id": "AAAAA9E39B8D776544299B9",
+              "name": "utils/"
+            },
+            {
+              "_type": "UMLPackage",
+              "_id": "AAAAAB00BCDF6034A4D3DB3",
+              "name": "uploads/"
+            }
+          ]
+        },
+        {
+          "_type": "UMLPackage",
+          "_id": "AAAAA313329886894491AB6",
+          "name": "client/",
+          "ownedElements": [
+            {
+              "_type": "UMLPackage",
+              "_id": "AAAAAFB99A856B76D413580",
+              "name": "src/components/"
+            },
+            {
+              "_type": "UMLPackage",
+              "_id": "AAAAAD3847942517B4F9A80",
+              "name": "src/pages/"
+            },
+            {
+              "_type": "UMLPackage",
+              "_id": "AAAAA43625974F46D43ABB5",
+              "name": "src/context/"
+            },
+            {
+              "_type": "UMLPackage",
+              "_id": "AAAAA9AD775AF8C614591A9",
+              "name": "src/services/"
+            },
+            {
+              "_type": "UMLPackage",
+              "_id": "AAAAA1A4D741C0815455CB0",
+              "name": "src/routes/"
+            }
+          ]
+        },
+        {
+          "_type": "UMLPackage",
+          "_id": "AAAAA711A4BD03DEE4C89A5",
+          "name": "docs/",
+          "ownedElements": [
+            {
+              "_type": "UMLPackage",
+              "_id": "AAAAACD7E1EADD3B54328B2",
+              "name": "report/"
+            },
+            {
+              "_type": "UMLPackage",
+              "_id": "AAAAA114B6B11E6AE4EB2BD",
+              "name": "diagrams/"
+            },
+            {
+              "_type": "UMLPackage",
+              "_id": "AAAAADC721D38494F45A887",
+              "name": "obsidian-vault/"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

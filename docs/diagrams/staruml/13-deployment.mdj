@@ -1,0 +1,77 @@
+{
+  "_type": "Project",
+  "_id": "AAAAA64396F3CEF9D4EA19B",
+  "name": "13 Deployment Diagram",
+  "ownedElements": [
+    {
+      "_type": "UMLModel",
+      "_id": "AAAAAE82693558679406688",
+      "_parent": {
+        "$ref": "AAAAA64396F3CEF9D4EA19B"
+      },
+      "name": "Model",
+      "ownedElements": [
+        {
+          "_type": "UMLNode",
+          "_id": "AAAAA1E78222ACD3E47ADBF",
+          "name": "Client Browser",
+          "ownedElements": [
+            {
+              "_type": "UMLArtifact",
+              "_id": "AAAAA99AF18E54DBF45EC93",
+              "name": "React SPA Bundle"
+            }
+          ]
+        },
+        {
+          "_type": "UMLNode",
+          "_id": "AAAAA086DBF8225164D44B7",
+          "name": "Reverse Proxy (Nginx)",
+          "ownedElements": [
+            {
+              "_type": "UMLArtifact",
+              "_id": "AAAAA4AC524BA91A94D9A94",
+              "name": "SSL / Static Proxy / API Route Proxy"
+            }
+          ]
+        },
+        {
+          "_type": "UMLNode",
+          "_id": "AAAAAC045420A8526410DA5",
+          "name": "Application Server",
+          "ownedElements": [
+            {
+              "_type": "UMLArtifact",
+              "_id": "AAAAA75F1F778679241CB84",
+              "name": "Node.js / Express App (PM2)"
+            }
+          ]
+        },
+        {
+          "_type": "UMLNode",
+          "_id": "AAAAAA3C0A4F5F2E340C6A7",
+          "name": "Database Server",
+          "ownedElements": [
+            {
+              "_type": "UMLArtifact",
+              "_id": "AAAAA2AFE29FAB2EC4E7ABF",
+              "name": "PostgreSQL Database"
+            }
+          ]
+        },
+        {
+          "_type": "UMLNode",
+          "_id": "AAAAA653269934BDD4D258F",
+          "name": "Cloud Storage",
+          "ownedElements": [
+            {
+              "_type": "UMLArtifact",
+              "_id": "AAAAA045E569A562E4D8A86",
+              "name": "AWS S3 / Cloudinary Bucket"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,185 @@
+{
+  "_type": "Project",
+  "_id": "AAAAAE75C5DA176CF4B8FAB",
+  "name": "03 Entity Relationship Diagram",
+  "ownedElements": [
+    {
+      "_type": "ERDDataModel",
+      "_id": "AAAAAE086A3B2E7804BD7BE",
+      "name": "Data Model",
+      "ownedElements": [
+        {
+          "_type": "ERDEntity",
+          "_id": "AAAAA1CE78E4AB8234DD1A3",
+          "name": "USER",
+          "columns": [
+            {
+              "_type": "ERDColumn",
+              "_id": "AAAAA50EC806E431D4A3C90",
+              "name": "id",
+              "type": "INTEGER",
+              "primaryKey": true
+            },
+            {
+              "_type": "ERDColumn",
+              "_id": "AAAAA20930DD25A51483999",
+              "name": "name",
+              "type": "VARCHAR"
+            },
+            {
+              "_type": "ERDColumn",
+              "_id": "AAAAAF81996E342074BF286",
+              "name": "email",
+              "type": "VARCHAR",
+              "unique": true
+            },
+            {
+              "_type": "ERDColumn",
+              "_id": "AAAAA29AAB3F08C4D46EC8D",
+              "name": "passwordHash",
+              "type": "VARCHAR"
+            },
+            {
+              "_type": "ERDColumn",
+              "_id": "AAAAA7DDF982E40684E6693",
+              "name": "role",
+              "type": "ENUM('admin','manager','customer')"
+            }
+          ]
+        },
+        {
+          "_type": "ERDEntity",
+          "_id": "AAAAA884DCEA1352C4AE8B2",
+          "name": "CATEGORY",
+          "columns": [
+            {
+              "_type": "ERDColumn",
+              "_id": "AAAAA40ACA094DC7B4F3DB3",
+              "name": "id",
+              "type": "INTEGER",
+              "primaryKey": true
+            },
+            {
+              "_type": "ERDColumn",
+              "_id": "AAAAA4896E65A30884D9EB7",
+              "name": "name",
+              "type": "VARCHAR",
+              "unique": true
+            }
+          ]
+        },
+        {
+          "_type": "ERDEntity",
+          "_id": "AAAAAE5B2059ACA2241CE84",
+          "name": "VEHICLE",
+          "columns": [
+            {
+              "_type": "ERDColumn",
+              "_id": "AAAAA13C2ADD957B747D5A7",
+              "name": "id",
+              "type": "INTEGER",
+              "primaryKey": true
+            },
+            {
+              "_type": "ERDColumn",
+              "_id": "AAAAA6C1B5BB0914E49DABE",
+              "name": "name",
+              "type": "VARCHAR"
+            },
+            {
+              "_type": "ERDColumn",
+              "_id": "AAAAA81A4937833C54F2E92",
+              "name": "brand",
+              "type": "VARCHAR"
+            },
+            {
+              "_type": "ERDColumn",
+              "_id": "AAAAA47E67DDFF395447A8B",
+              "name": "model",
+              "type": "VARCHAR"
+            },
+            {
+              "_type": "ERDColumn",
+              "_id": "AAAAA9B6E431E49B04407B5",
+              "name": "year",
+              "type": "INTEGER"
+            },
+            {
+              "_type": "ERDColumn",
+              "_id": "AAAAA8FE8D9DABD304C2792",
+              "name": "dailyPrice",
+              "type": "DECIMAL(10,2)"
+            },
+            {
+              "_type": "ERDColumn",
+              "_id": "AAAAAC4CDBF7A6AC84BFC8F",
+              "name": "categoryId",
+              "type": "INTEGER",
+              "foreignKey": true
+            },
+            {
+              "_type": "ERDColumn",
+              "_id": "AAAAADD756AB5089D4695BB",
+              "name": "managerId",
+              "type": "INTEGER",
+              "foreignKey": true
+            }
+          ]
+        },
+        {
+          "_type": "ERDEntity",
+          "_id": "AAAAAC576799633C6436384",
+          "name": "RENTAL_REQUEST",
+          "columns": [
+            {
+              "_type": "ERDColumn",
+              "_id": "AAAAA78B2FC21A7EF45B39B",
+              "name": "id",
+              "type": "INTEGER",
+              "primaryKey": true
+            },
+            {
+              "_type": "ERDColumn",
+              "_id": "AAAAAEC0453AB2E9C4CDA91",
+              "name": "startDate",
+              "type": "DATEONLY"
+            },
+            {
+              "_type": "ERDColumn",
+              "_id": "AAAAA3EB7B20550ED46AEBD",
+              "name": "endDate",
+              "type": "DATEONLY"
+            },
+            {
+              "_type": "ERDColumn",
+              "_id": "AAAAA3EF386A8653D403EA5",
+              "name": "status",
+              "type": "ENUM('pending','approved','rejected')"
+            },
+            {
+              "_type": "ERDColumn",
+              "_id": "AAAAA7A51762E2E7443F495",
+              "name": "customerId",
+              "type": "INTEGER",
+              "foreignKey": true
+            },
+            {
+              "_type": "ERDColumn",
+              "_id": "AAAAA254E4297FD0542A687",
+              "name": "vehicleId",
+              "type": "INTEGER",
+              "foreignKey": true
+            },
+            {
+              "_type": "ERDColumn",
+              "_id": "AAAAA847CA2107B1B410697",
+              "name": "reviewedBy",
+              "type": "INTEGER",
+              "foreignKey": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

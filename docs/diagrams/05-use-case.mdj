@@ -1,0 +1,87 @@
+{
+  "_type": "Project",
+  "_id": "AAAAAA04CD2843ADE483B98",
+  "name": "05 Use Case Diagram",
+  "ownedElements": [
+    {
+      "_type": "UMLModel",
+      "_id": "AAAAAB9A3FB5AF6714AAA95",
+      "_parent": {
+        "$ref": "AAAAAA04CD2843ADE483B98"
+      },
+      "name": "Model",
+      "ownedElements": [
+        {
+          "_type": "UMLActor",
+          "_id": "AAAAA6C18B97137FE44EB9F",
+          "name": "Admin"
+        },
+        {
+          "_type": "UMLActor",
+          "_id": "AAAAA6FFCA6D5CD43465A98",
+          "name": "Vehicle Manager"
+        },
+        {
+          "_type": "UMLActor",
+          "_id": "AAAAA239951FD528F4F3AB5",
+          "name": "Customer"
+        },
+        {
+          "_type": "UMLUseCase",
+          "_id": "AAAAA455C25FF72CF44FAB8",
+          "name": "Manage Users"
+        },
+        {
+          "_type": "UMLUseCase",
+          "_id": "AAAAADBE982DB81FF4B329F",
+          "name": "Manage All Vehicles"
+        },
+        {
+          "_type": "UMLUseCase",
+          "_id": "AAAAADCB3102BB6A24E43AA",
+          "name": "Approve / Reject Requests"
+        },
+        {
+          "_type": "UMLUseCase",
+          "_id": "AAAAA462992E3D1D143CEB5",
+          "name": "View Admin Dashboard"
+        },
+        {
+          "_type": "UMLUseCase",
+          "_id": "AAAAA3EB7166963364A638B",
+          "name": "Manage Own Vehicles"
+        },
+        {
+          "_type": "UMLUseCase",
+          "_id": "AAAAAAB86515A04074453A2",
+          "name": "Upload Vehicle Images"
+        },
+        {
+          "_type": "UMLUseCase",
+          "_id": "AAAAAC5275FED56794E75AA",
+          "name": "View Fleet Requests"
+        },
+        {
+          "_type": "UMLUseCase",
+          "_id": "AAAAA3E479F3F05EE46209C",
+          "name": "Register / Login"
+        },
+        {
+          "_type": "UMLUseCase",
+          "_id": "AAAAAC1DFA6877AEB489288",
+          "name": "Browse & Search Vehicles"
+        },
+        {
+          "_type": "UMLUseCase",
+          "_id": "AAAAAD3FEA13669F048D889",
+          "name": "Submit Rental Request"
+        },
+        {
+          "_type": "UMLUseCase",
+          "_id": "AAAAA4813F38E11024C2198",
+          "name": "View Own Requests"
+        }
+      ]
+    }
+  ]
+}

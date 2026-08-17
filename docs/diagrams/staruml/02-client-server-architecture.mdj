@@ -1,0 +1,66 @@
+{
+  "_type": "Project",
+  "_id": "AAAAAE8A5F8C2F5D9435ABC",
+  "name": "02 Client-Server Architecture",
+  "ownedElements": [
+    {
+      "_type": "UMLModel",
+      "_id": "AAAAAD692155AA5BC47A3AA",
+      "_parent": {
+        "$ref": "AAAAAE8A5F8C2F5D9435ABC"
+      },
+      "name": "Model",
+      "ownedElements": [
+        {
+          "_type": "UMLPackage",
+          "_id": "AAAAA4E3E5C2486114B0B84",
+          "name": "Client Layer",
+          "ownedElements": [
+            {
+              "_type": "UMLClass",
+              "_id": "AAAAAEEFC7D4F18A641CDBB",
+              "name": "Pages & Components"
+            },
+            {
+              "_type": "UMLClass",
+              "_id": "AAAAA7A3F4A429A8B42F2AC",
+              "name": "API Services (Axios)"
+            },
+            {
+              "_type": "UMLClass",
+              "_id": "AAAAA236C21631205402A8A",
+              "name": "AuthContext State"
+            }
+          ]
+        },
+        {
+          "_type": "UMLPackage",
+          "_id": "AAAAA5A9CA9FB86984C9196",
+          "name": "Server Layer",
+          "ownedElements": [
+            {
+              "_type": "UMLClass",
+              "_id": "AAAAA6176139B6508422DB4",
+              "name": "API Routes"
+            },
+            {
+              "_type": "UMLClass",
+              "_id": "AAAAA7E95CC024C944159A1",
+              "name": "Middleware Stack"
+            },
+            {
+              "_type": "UMLClass",
+              "_id": "AAAAAA4D0BDBF7DE747CA86",
+              "name": "Controllers"
+            },
+            {
+              "_type": "UMLClass",
+              "_id": "AAAAA5844635CB11547FDA1",
+              "name": "Sequelize Models"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

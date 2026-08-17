@@ -1,0 +1,81 @@
+{
+  "_type": "Project",
+  "_id": "AAAAA6A4092BB6B9C435588",
+  "name": "07 Sequence User Login",
+  "ownedElements": [
+    {
+      "_type": "UMLModel",
+      "_id": "AAAAAB2C3542BC44A40119D",
+      "_parent": {
+        "$ref": "AAAAA6A4092BB6B9C435588"
+      },
+      "name": "Model",
+      "ownedElements": [
+        {
+          "_type": "UMLInteraction",
+          "_id": "AAAAADD2FDC0D46B74E1788",
+          "name": "User Login Sequence",
+          "lifelines": [
+            {
+              "_type": "UMLLifeline",
+              "_id": "AAAAAD9BB07088CA447F1BE",
+              "name": "User"
+            },
+            {
+              "_type": "UMLLifeline",
+              "_id": "AAAAA3D58A386362B4BD2AA",
+              "name": "React Client"
+            },
+            {
+              "_type": "UMLLifeline",
+              "_id": "AAAAA470E35B158834B51AE",
+              "name": "Express Server"
+            },
+            {
+              "_type": "UMLLifeline",
+              "_id": "AAAAA743E6845411A4D9195",
+              "name": "Auth Controller"
+            },
+            {
+              "_type": "UMLLifeline",
+              "_id": "AAAAA506D7B8CED1E4797B4",
+              "name": "Database"
+            }
+          ],
+          "messages": [
+            {
+              "_type": "UMLMessage",
+              "_id": "AAAAA9E6912837A7B4E45A9",
+              "name": "Submit Login Form (email, password)"
+            },
+            {
+              "_type": "UMLMessage",
+              "_id": "AAAAA3E30FDE6642F42CDA4",
+              "name": "POST /api/auth/login"
+            },
+            {
+              "_type": "UMLMessage",
+              "_id": "AAAAA05BA9B6E8FF748868A",
+              "name": "User.findOne({where:{email}})"
+            },
+            {
+              "_type": "UMLMessage",
+              "_id": "AAAAA2231E905DA0E4ECA93",
+              "name": "bcrypt.compare(password, hash)"
+            },
+            {
+              "_type": "UMLMessage",
+              "_id": "AAAAA42907E55F1CC41FF80",
+              "name": "jwt.sign({id, role})"
+            },
+            {
+              "_type": "UMLMessage",
+              "_id": "AAAAA782AA4406E414E0EAA",
+              "name": "200 OK {user, token}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "_type": "Project",
+  "_id": "AAAAAFC3386483DCF4B51BF",
+  "name": "04 Database Schema",
+  "ownedElements": [
+    {
+      "_type": "UMLModel",
+      "_id": "AAAAA29958AE748A1490499",
+      "_parent": {
+        "$ref": "AAAAAFC3386483DCF4B51BF"
+      },
+      "name": "Model",
+      "ownedElements": [
+        {
+          "_type": "UMLClass",
+          "_id": "AAAAAEE717F9995824619A4",
+          "name": "users",
+          "attributes": [
+            {
+              "_type": "UMLAttribute",
+              "_id": "AAAAAAA95AE60965C4062A6",
+              "name": "id: int PK"
+            },
+            {
+              "_type": "UMLAttribute",
+              "_id": "AAAAA90CCD94A934946DF96",
+              "name": "name: string"
+            },
+            {
+              "_type": "UMLAttribute",
+              "_id": "AAAAA8C84F4F9535B44358C",
+              "name": "email: string UNIQUE"
+            },
+            {
+              "_type": "UMLAttribute",
+              "_id": "AAAAA00329194D83C435DA9",
+              "name": "passwordHash: string"
+            },
+            {
+              "_type": "UMLAttribute",
+              "_id": "AAAAAA7388F1C657442A7BC",
+              "name": "role: enum(admin,manager,customer)"
+            }
+          ]
+        },
+        {
+          "_type": "UMLClass",
+          "_id": "AAAAA40A071968BD74A9EAE",
+          "name": "categories",
+          "attributes": [
+            {
+              "_type": "UMLAttribute",
+              "_id": "AAAAAF4497448B26F4303BE",
+              "name": "id: int PK"
+            },
+            {
+              "_type": "UMLAttribute",
+              "_id": "AAAAAECB44BCC9D4545C9AC",
+              "name": "name: string UNIQUE"
+            }
+          ]
+        },
+        {
+          "_type": "UMLClass",
+          "_id": "AAAAAE87193D95B3E4FD7AC",
+          "name": "vehicles",
+          "attributes": [
+            {
+              "_type": "UMLAttribute",
+              "_id": "AAAAA8F83B25B4A894797A6",
+              "name": "id: int PK"
+            },
+            {
+              "_type": "UMLAttribute",
+              "_id": "AAAAAFB258384CBBF44FAA9",
+              "name": "name: string"
+            },
+            {
+              "_type": "UMLAttribute",
+              "_id": "AAAAACA81C56A8207419B99",
+              "name": "brand: string"
+            },
+            {
+              "_type": "UMLAttribute",
+              "_id": "AAAAA1ABFA7AA899F43339E",
+              "name": "model: string"
+            },
+            {
+              "_type": "UMLAttribute",
+              "_id": "AAAAA80F51C07DE6C41DC8E",
+              "name": "year: int"
+            },
+            {
+              "_type": "UMLAttribute",
+              "_id": "AAAAAF64C693C93BC4755B6",
+              "name": "transmission: enum(automatic,manual)"
+            },
+            {
+              "_type": "UMLAttribute",
+              "_id": "AAAAABEFCB896D91A4E48AC",
+              "name": "fuelType: enum(petrol,diesel,electric,hybrid)"
+            },
+            {
+              "_type": "UMLAttribute",
+              "_id": "AAAAAFA19479309E04E1484",
+              "name": "dailyPrice: decimal"
+            },
+            {
+              "_type": "UMLAttribute",
+              "_id": "AAAAA58F06453E2974C3CA0",
+              "name": "availabilityStatus: enum(available,unavailable)"
+            },
+            {
+              "_type": "UMLAttribute",
+              "_id": "AAAAAD4546A857334436097",
+              "name": "categoryId: int FK"
+            },
+            {
+              "_type": "UMLAttribute",
+              "_id": "AAAAAC788174899484CFBA5",
+              "name": "managerId: int FK"
+            }
+          ]
+        },
+        {
+          "_type": "UMLClass",
+          "_id": "AAAAADE7C0F2DEAE4457182",
+          "name": "rental_requests",
+          "attributes": [
+            {
+              "_type": "UMLAttribute",
+              "_id": "AAAAACD5B5559F421439A86",
+              "name": "id: int PK"
+            },
+            {
+              "_type": "UMLAttribute",
+              "_id": "AAAAAD6D5B9C3BDA7456BB1",
+              "name": "startDate: date"
+            },
+            {
+              "_type": "UMLAttribute",
+              "_id": "AAAAABFDD44D524404CD5B1",
+              "name": "endDate: date"
+            },
+            {
+              "_type": "UMLAttribute",
+              "_id": "AAAAA943C3D9652054371AB",
+              "name": "status: enum(pending,approved,rejected)"
+            },
+            {
+              "_type": "UMLAttribute",
+              "_id": "AAAAA27EDB99E24034764AF",
+              "name": "customerId: int FK"
+            },
+            {
+              "_type": "UMLAttribute",
+              "_id": "AAAAA7195D8FB033348F9B0",
+              "name": "vehicleId: int FK"
+            },
+            {
+              "_type": "UMLAttribute",
+              "_id": "AAAAA5CE9E856F2204687BB",
+              "name": "reviewedBy: int FK"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

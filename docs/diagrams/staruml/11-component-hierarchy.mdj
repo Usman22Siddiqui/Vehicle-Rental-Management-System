@@ -1,0 +1,99 @@
+{
+  "_type": "Project",
+  "_id": "AAAAA40A91E6F47214C38AE",
+  "name": "11 React Component Hierarchy",
+  "ownedElements": [
+    {
+      "_type": "UMLModel",
+      "_id": "AAAAA1796B8D287CB4B4890",
+      "_parent": {
+        "$ref": "AAAAA40A91E6F47214C38AE"
+      },
+      "name": "Model",
+      "ownedElements": [
+        {
+          "_type": "UMLClass",
+          "_id": "AAAAA35F92597239C456A84",
+          "name": "App",
+          "operations": [
+            {
+              "_type": "UMLOperation",
+              "_id": "AAAAAF260069E85B64A6FA9",
+              "name": "renders BrowserRouter"
+            }
+          ]
+        },
+        {
+          "_type": "UMLClass",
+          "_id": "AAAAA0F52FD710CAE48D28C",
+          "name": "AuthProvider (Context)"
+        },
+        {
+          "_type": "UMLClass",
+          "_id": "AAAAAE404D5C2AC054FF8AD",
+          "name": "Navbar"
+        },
+        {
+          "_type": "UMLClass",
+          "_id": "AAAAA4C1409BEC7054AA6AD",
+          "name": "Sidebar"
+        },
+        {
+          "_type": "UMLClass",
+          "_id": "AAAAAC7F766770A064ECE97",
+          "name": "AppRoutes"
+        },
+        {
+          "_type": "UMLClass",
+          "_id": "AAAAAA7A155E1C2274AAF80",
+          "name": "ProtectedRoute"
+        },
+        {
+          "_type": "UMLClass",
+          "_id": "AAAAA07CBE4938C964DE689",
+          "name": "Home"
+        },
+        {
+          "_type": "UMLClass",
+          "_id": "AAAAAC1A7AF4479664A1DB2",
+          "name": "VehicleList"
+        },
+        {
+          "_type": "UMLClass",
+          "_id": "AAAAA2CC9F285745A4A348B",
+          "name": "VehicleDetail"
+        },
+        {
+          "_type": "UMLClass",
+          "_id": "AAAAA2283B4CA39DC42E0B5",
+          "name": "AdminOverview"
+        },
+        {
+          "_type": "UMLClass",
+          "_id": "AAAAABAB9F3A8691B45FAAC",
+          "name": "AdminUsers"
+        },
+        {
+          "_type": "UMLClass",
+          "_id": "AAAAAF0B507B632B041BBB8",
+          "name": "AdminVehicles"
+        },
+        {
+          "_type": "UMLClass",
+          "_id": "AAAAAC6651322C238453685",
+          "name": "AdminRequests"
+        },
+        {
+          "_type": "UMLClass",
+          "_id": "AAAAA28B145FB68404B119F",
+          "name": "VehicleCard"
+        },
+        {
+          "_type": "UMLClass",
+          "_id": "AAAAA111EB7BAC890408DB4",
+          "name": "StatCard"
+        }
+      ]
+    }
+  ]
+}

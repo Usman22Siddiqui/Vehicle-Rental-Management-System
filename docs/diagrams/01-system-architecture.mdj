@@ -1,0 +1,79 @@
+{
+  "_type": "Project",
+  "_id": "AAAAA0C94F14476BE4EB3BB",
+  "name": "01 System Architecture",
+  "ownedElements": [
+    {
+      "_type": "UMLModel",
+      "_id": "AAAAA949DE97FD475465389",
+      "_parent": {
+        "$ref": "AAAAA0C94F14476BE4EB3BB"
+      },
+      "name": "Model",
+      "ownedElements": [
+        {
+          "_type": "UMLPackage",
+          "_id": "AAAAAF9364E8A895F4439A5",
+          "name": "System Architecture",
+          "ownedElements": [
+            {
+              "_type": "UMLComponent",
+              "_id": "AAAAA0337F58661624D8898",
+              "name": "React SPA (Browser)"
+            },
+            {
+              "_type": "UMLComponent",
+              "_id": "AAAAAFED8BF597D454D5CA6",
+              "name": "React Router"
+            },
+            {
+              "_type": "UMLComponent",
+              "_id": "AAAAA5A869E2B81004940B8",
+              "name": "Axios HTTP Client"
+            },
+            {
+              "_type": "UMLComponent",
+              "_id": "AAAAA460916A10B654E2698",
+              "name": "Express.js API Server"
+            },
+            {
+              "_type": "UMLComponent",
+              "_id": "AAAAAB42D64CE61E4440F90",
+              "name": "Auth Middleware"
+            },
+            {
+              "_type": "UMLComponent",
+              "_id": "AAAAA6990E45E6660478F84",
+              "name": "Role Middleware"
+            },
+            {
+              "_type": "UMLComponent",
+              "_id": "AAAAAD556CFB0AA7840C781",
+              "name": "Controllers"
+            },
+            {
+              "_type": "UMLComponent",
+              "_id": "AAAAA13BA33668CBA4DA6B3",
+              "name": "Sequelize ORM"
+            },
+            {
+              "_type": "UMLComponent",
+              "_id": "AAAAA40C6A05645334A41BE",
+              "name": "Multer Upload Middleware"
+            },
+            {
+              "_type": "UMLComponent",
+              "_id": "AAAAA84432320212D435A92",
+              "name": "SQLite / PostgreSQL Database"
+            },
+            {
+              "_type": "UMLComponent",
+              "_id": "AAAAA4FC5994DEB41423EB1",
+              "name": "File Storage (uploads/)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

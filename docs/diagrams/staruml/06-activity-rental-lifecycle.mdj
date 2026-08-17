@@ -1,0 +1,79 @@
+{
+  "_type": "Project",
+  "_id": "AAAAAA7FB2E16231A4266B5",
+  "name": "06 Activity Rental Request Lifecycle",
+  "ownedElements": [
+    {
+      "_type": "UMLModel",
+      "_id": "AAAAA171CAE8579BB4211A7",
+      "_parent": {
+        "$ref": "AAAAAA7FB2E16231A4266B5"
+      },
+      "name": "Model",
+      "ownedElements": [
+        {
+          "_type": "UMLActivity",
+          "_id": "AAAAA7484937C10F143B7BA",
+          "name": "Rental Lifecycle Activity",
+          "nodes": [
+            {
+              "_type": "UMLInitialNode",
+              "_id": "AAAAA21CFCD3411564B25A2",
+              "name": "Start"
+            },
+            {
+              "_type": "UMLAction",
+              "_id": "AAAAA628434952B654DE89E",
+              "name": "Select Vehicle & Dates"
+            },
+            {
+              "_type": "UMLDecisionNode",
+              "_id": "AAAAA13D92C666C904C3D8B",
+              "name": "Client Validation"
+            },
+            {
+              "_type": "UMLAction",
+              "_id": "AAAAA41802D667F97469998",
+              "name": "POST /api/requests"
+            },
+            {
+              "_type": "UMLDecisionNode",
+              "_id": "AAAAA2A574AC50731406395",
+              "name": "Date Overlap Check"
+            },
+            {
+              "_type": "UMLAction",
+              "_id": "AAAAACADDC542871742E89F",
+              "name": "Create Request (status=pending)"
+            },
+            {
+              "_type": "UMLAction",
+              "_id": "AAAAAF159E4B12D774FDEAD",
+              "name": "Admin Review"
+            },
+            {
+              "_type": "UMLDecisionNode",
+              "_id": "AAAAAE5F64D4706D44554BC",
+              "name": "Approval Re-check Overlap"
+            },
+            {
+              "_type": "UMLAction",
+              "_id": "AAAAAE876C5E683554285AF",
+              "name": "Status -> approved"
+            },
+            {
+              "_type": "UMLAction",
+              "_id": "AAAAA89AB2E476EEC43438E",
+              "name": "Status -> rejected"
+            },
+            {
+              "_type": "UMLActivityFinalNode",
+              "_id": "AAAAA3E201A62338F40B0B6",
+              "name": "End"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

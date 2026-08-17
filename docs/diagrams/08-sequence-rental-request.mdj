@@ -1,0 +1,81 @@
+{
+  "_type": "Project",
+  "_id": "AAAAA8FC9676AB1784C2690",
+  "name": "08 Sequence Vehicle Rental Request",
+  "ownedElements": [
+    {
+      "_type": "UMLModel",
+      "_id": "AAAAAE80A81317045472782",
+      "_parent": {
+        "$ref": "AAAAA8FC9676AB1784C2690"
+      },
+      "name": "Model",
+      "ownedElements": [
+        {
+          "_type": "UMLInteraction",
+          "_id": "AAAAAB62AD1112B7B4B179C",
+          "name": "Rental Request Sequence",
+          "lifelines": [
+            {
+              "_type": "UMLLifeline",
+              "_id": "AAAAA87032E3D12DF4555BE",
+              "name": "Customer"
+            },
+            {
+              "_type": "UMLLifeline",
+              "_id": "AAAAA6E7798D9FCAE4D749D",
+              "name": "React Client"
+            },
+            {
+              "_type": "UMLLifeline",
+              "_id": "AAAAA51B3CFA970E84BE5A1",
+              "name": "Express API"
+            },
+            {
+              "_type": "UMLLifeline",
+              "_id": "AAAAAB845C9F4293441E09D",
+              "name": "Database"
+            },
+            {
+              "_type": "UMLLifeline",
+              "_id": "AAAAA12A5899EC0304DA4AA",
+              "name": "Admin"
+            }
+          ],
+          "messages": [
+            {
+              "_type": "UMLMessage",
+              "_id": "AAAAA281564D6838E4A7A81",
+              "name": "Request Rental (startDate, endDate)"
+            },
+            {
+              "_type": "UMLMessage",
+              "_id": "AAAAA8DA9A908E6644A9681",
+              "name": "POST /api/requests"
+            },
+            {
+              "_type": "UMLMessage",
+              "_id": "AAAAACF58FAC853A34C6B9E",
+              "name": "Check date overlap"
+            },
+            {
+              "_type": "UMLMessage",
+              "_id": "AAAAAE88C08B355B849ABA8",
+              "name": "Create request (status=pending)"
+            },
+            {
+              "_type": "UMLMessage",
+              "_id": "AAAAA4A2C8E138C2A43D98F",
+              "name": "PATCH /api/requests/:id/approve"
+            },
+            {
+              "_type": "UMLMessage",
+              "_id": "AAAAA5C8C9E39A50E42D59B",
+              "name": "Re-check overlap & update status=approved"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

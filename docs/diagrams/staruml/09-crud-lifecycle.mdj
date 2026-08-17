@@ -1,0 +1,59 @@
+{
+  "_type": "Project",
+  "_id": "AAAAA06650BC3CA7E41B699",
+  "name": "09 CRUD Request Lifecycle",
+  "ownedElements": [
+    {
+      "_type": "UMLModel",
+      "_id": "AAAAAA4A001A371A54149B8",
+      "_parent": {
+        "$ref": "AAAAA06650BC3CA7E41B699"
+      },
+      "name": "Model",
+      "ownedElements": [
+        {
+          "_type": "UMLPackage",
+          "_id": "AAAAAA9442851D90549038E",
+          "name": "CRUD Request Layers",
+          "ownedElements": [
+            {
+              "_type": "UMLComponent",
+              "_id": "AAAAAC07A1906AB64441A8D",
+              "name": "UI Component"
+            },
+            {
+              "_type": "UMLComponent",
+              "_id": "AAAAA3ABA81085DCB4FCEA2",
+              "name": "API Service (Axios)"
+            },
+            {
+              "_type": "UMLComponent",
+              "_id": "AAAAAF2A5460845524D7787",
+              "name": "Route Handler"
+            },
+            {
+              "_type": "UMLComponent",
+              "_id": "AAAAA8C4B8A326D0E45E2B0",
+              "name": "Middleware Chain"
+            },
+            {
+              "_type": "UMLComponent",
+              "_id": "AAAAA1B7B934EE5B8463AAF",
+              "name": "Controller"
+            },
+            {
+              "_type": "UMLComponent",
+              "_id": "AAAAA1509918C39024139AE",
+              "name": "Sequelize Model"
+            },
+            {
+              "_type": "UMLComponent",
+              "_id": "AAAAA0E28AAA96808414C97",
+              "name": "Database"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

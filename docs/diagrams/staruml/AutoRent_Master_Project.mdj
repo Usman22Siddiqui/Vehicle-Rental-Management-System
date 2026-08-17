@@ -1,0 +1,1164 @@
+{
+  "_type": "Project",
+  "_id": "AAAAA2C0CEC881F1D4F2FB6",
+  "name": "AutoRent Complete StarUML Project",
+  "ownedElements": [
+    {
+      "_type": "UMLModel",
+      "_id": "AAAAA7DD6148EC65C4D09AD",
+      "_parent": {
+        "$ref": "AAAAA2C0CEC881F1D4F2FB6"
+      },
+      "name": "Model",
+      "ownedElements": [
+        {
+          "_type": "UMLPackage",
+          "_id": "AAAAAD1E1495B2F9849F1B1",
+          "name": "System Architecture",
+          "ownedElements": [
+            {
+              "_type": "UMLComponent",
+              "_id": "AAAAA665DDAEA3B8C4E3886",
+              "name": "React SPA (Browser)"
+            },
+            {
+              "_type": "UMLComponent",
+              "_id": "AAAAA242C45A69D1C409BAA",
+              "name": "React Router"
+            },
+            {
+              "_type": "UMLComponent",
+              "_id": "AAAAA5931BC5D1F4D490180",
+              "name": "Axios HTTP Client"
+            },
+            {
+              "_type": "UMLComponent",
+              "_id": "AAAAAEBED51806B3F49708E",
+              "name": "Express.js API Server"
+            },
+            {
+              "_type": "UMLComponent",
+              "_id": "AAAAA851B87B5FBAF42C1AD",
+              "name": "Auth Middleware"
+            },
+            {
+              "_type": "UMLComponent",
+              "_id": "AAAAA875807993ED54DECA7",
+              "name": "Role Middleware"
+            },
+            {
+              "_type": "UMLComponent",
+              "_id": "AAAAAB25F5FDDD5F1428D8C",
+              "name": "Controllers"
+            },
+            {
+              "_type": "UMLComponent",
+              "_id": "AAAAA5271F1C4DFF04C01A6",
+              "name": "Sequelize ORM"
+            },
+            {
+              "_type": "UMLComponent",
+              "_id": "AAAAA910815E1E7AC4597AD",
+              "name": "Multer Upload Middleware"
+            },
+            {
+              "_type": "UMLComponent",
+              "_id": "AAAAAE2ED9432FF33455680",
+              "name": "SQLite / PostgreSQL Database"
+            },
+            {
+              "_type": "UMLComponent",
+              "_id": "AAAAA96A6A91C16D243C182",
+              "name": "File Storage (uploads/)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_type": "UMLModel",
+      "_id": "AAAAAB91770EC643F4FAABA",
+      "_parent": {
+        "$ref": "AAAAA2C0CEC881F1D4F2FB6"
+      },
+      "name": "Model",
+      "ownedElements": [
+        {
+          "_type": "UMLPackage",
+          "_id": "AAAAA09A8800B132F48A097",
+          "name": "Client Layer",
+          "ownedElements": [
+            {
+              "_type": "UMLClass",
+              "_id": "AAAAAF7EC9C9B21F2439D94",
+              "name": "Pages & Components"
+            },
+            {
+              "_type": "UMLClass",
+              "_id": "AAAAA4D94A900AC94492B89",
+              "name": "API Services (Axios)"
+            },
+            {
+              "_type": "UMLClass",
+              "_id": "AAAAA77F73EEAEE594F86AA",
+              "name": "AuthContext State"
+            }
+          ]
+        },
+        {
+          "_type": "UMLPackage",
+          "_id": "AAAAA8C4C8E8904F449D6B7",
+          "name": "Server Layer",
+          "ownedElements": [
+            {
+              "_type": "UMLClass",
+              "_id": "AAAAAEDE21B779DA64323AF",
+              "name": "API Routes"
+            },
+            {
+              "_type": "UMLClass",
+              "_id": "AAAAAED98021392354FD4A0",
+              "name": "Middleware Stack"
+            },
+            {
+              "_type": "UMLClass",
+              "_id": "AAAAA412B87AF9A034EC4B3",
+              "name": "Controllers"
+            },
+            {
+              "_type": "UMLClass",
+              "_id": "AAAAA47CD82D5D03746ABB5",
+              "name": "Sequelize Models"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_type": "ERDDataModel",
+      "_id": "AAAAA52A8C31D26034D348D",
+      "name": "Data Model",
+      "ownedElements": [
+        {
+          "_type": "ERDEntity",
+          "_id": "AAAAA3FA74747AD1E4CEDBC",
+          "name": "USER",
+          "columns": [
+            {
+              "_type": "ERDColumn",
+              "_id": "AAAAA1B317F356393483A8C",
+              "name": "id",
+              "type": "INTEGER",
+              "primaryKey": true
+            },
+            {
+              "_type": "ERDColumn",
+              "_id": "AAAAA4C48C4D07CF74157A7",
+              "name": "name",
+              "type": "VARCHAR"
+            },
+            {
+              "_type": "ERDColumn",
+              "_id": "AAAAAFC0E1A2B327E49F5B1",
+              "name": "email",
+              "type": "VARCHAR",
+              "unique": true
+            },
+            {
+              "_type": "ERDColumn",
+              "_id": "AAAAAAE484A1F06D341B0AA",
+              "name": "passwordHash",
+              "type": "VARCHAR"
+            },
+            {
+              "_type": "ERDColumn",
+              "_id": "AAAAA5914BCB5D0834FFA8C",
+              "name": "role",
+              "type": "ENUM('admin','manager','customer')"
+            }
+          ]
+        },
+        {
+          "_type": "ERDEntity",
+          "_id": "AAAAA199A6A2351754823A5",
+          "name": "CATEGORY",
+          "columns": [
+            {
+              "_type": "ERDColumn",
+              "_id": "AAAAAD0AFF1242EC7433E92",
+              "name": "id",
+              "type": "INTEGER",
+              "primaryKey": true
+            },
+            {
+              "_type": "ERDColumn",
+              "_id": "AAAAA2B678DA8A6504265B2",
+              "name": "name",
+              "type": "VARCHAR",
+              "unique": true
+            }
+          ]
+        },
+        {
+          "_type": "ERDEntity",
+          "_id": "AAAAA855160283C5A4239B1",
+          "name": "VEHICLE",
+          "columns": [
+            {
+              "_type": "ERDColumn",
+              "_id": "AAAAADB694C22A41A4EC5A5",
+              "name": "id",
+              "type": "INTEGER",
+              "primaryKey": true
+            },
+            {
+              "_type": "ERDColumn",
+              "_id": "AAAAACE70DD83CE254BE09C",
+              "name": "name",
+              "type": "VARCHAR"
+            },
+            {
+              "_type": "ERDColumn",
+              "_id": "AAAAAA90AF9BBFCEA4426A0",
+              "name": "brand",
+              "type": "VARCHAR"
+            },
+            {
+              "_type": "ERDColumn",
+              "_id": "AAAAAECC92E6A48154E68A8",
+              "name": "model",
+              "type": "VARCHAR"
+            },
+            {
+              "_type": "ERDColumn",
+              "_id": "AAAAA2EA473F5F3724E0E81",
+              "name": "year",
+              "type": "INTEGER"
+            },
+            {
+              "_type": "ERDColumn",
+              "_id": "AAAAA547FA5A6AA7F421FBA",
+              "name": "dailyPrice",
+              "type": "DECIMAL(10,2)"
+            },
+            {
+              "_type": "ERDColumn",
+              "_id": "AAAAA0A4D490ED45E491385",
+              "name": "categoryId",
+              "type": "INTEGER",
+              "foreignKey": true
+            },
+            {
+              "_type": "ERDColumn",
+              "_id": "AAAAA9EB04F578C0D40C585",
+              "name": "managerId",
+              "type": "INTEGER",
+              "foreignKey": true
+            }
+          ]
+        },
+        {
+          "_type": "ERDEntity",
+          "_id": "AAAAA99320869F8CD48E0AB",
+          "name": "RENTAL_REQUEST",
+          "columns": [
+            {
+              "_type": "ERDColumn",
+              "_id": "AAAAA52238EF6826B4F70A5",
+              "name": "id",
+              "type": "INTEGER",
+              "primaryKey": true
+            },
+            {
+              "_type": "ERDColumn",
+              "_id": "AAAAA99395B9789564B3FAA",
+              "name": "startDate",
+              "type": "DATEONLY"
+            },
+            {
+              "_type": "ERDColumn",
+              "_id": "AAAAA6E1ECBCED0844FCF93",
+              "name": "endDate",
+              "type": "DATEONLY"
+            },
+            {
+              "_type": "ERDColumn",
+              "_id": "AAAAAFE1BC456C09E42DBB5",
+              "name": "status",
+              "type": "ENUM('pending','approved','rejected')"
+            },
+            {
+              "_type": "ERDColumn",
+              "_id": "AAAAA37E68D8E7FE74156AB",
+              "name": "customerId",
+              "type": "INTEGER",
+              "foreignKey": true
+            },
+            {
+              "_type": "ERDColumn",
+              "_id": "AAAAABB7E3AACAA7C414E98",
+              "name": "vehicleId",
+              "type": "INTEGER",
+              "foreignKey": true
+            },
+            {
+              "_type": "ERDColumn",
+              "_id": "AAAAA85E39F0A17474210A4",
+              "name": "reviewedBy",
+              "type": "INTEGER",
+              "foreignKey": true
+            }
+          ]
+        }
+      ],
+      "_parent": {
+        "$ref": "AAAAA2C0CEC881F1D4F2FB6"
+      }
+    },
+    {
+      "_type": "UMLModel",
+      "_id": "AAAAADD4FD76CB0D6498E9D",
+      "_parent": {
+        "$ref": "AAAAA2C0CEC881F1D4F2FB6"
+      },
+      "name": "Model",
+      "ownedElements": [
+        {
+          "_type": "UMLClass",
+          "_id": "AAAAAED43B635946344058D",
+          "name": "users",
+          "attributes": [
+            {
+              "_type": "UMLAttribute",
+              "_id": "AAAAAE448CD7FA6334A799E",
+              "name": "id: int PK"
+            },
+            {
+              "_type": "UMLAttribute",
+              "_id": "AAAAAD5DA9AE870754C45A4",
+              "name": "name: string"
+            },
+            {
+              "_type": "UMLAttribute",
+              "_id": "AAAAAFDE6C911861B4B0E95",
+              "name": "email: string UNIQUE"
+            },
+            {
+              "_type": "UMLAttribute",
+              "_id": "AAAAA45775A6ECF384321A6",
+              "name": "passwordHash: string"
+            },
+            {
+              "_type": "UMLAttribute",
+              "_id": "AAAAABF95D811A84D4024A4",
+              "name": "role: enum(admin,manager,customer)"
+            }
+          ]
+        },
+        {
+          "_type": "UMLClass",
+          "_id": "AAAAA81D2DE04DACF45888F",
+          "name": "categories",
+          "attributes": [
+            {
+              "_type": "UMLAttribute",
+              "_id": "AAAAA4FA95EEB07CB47299E",
+              "name": "id: int PK"
+            },
+            {
+              "_type": "UMLAttribute",
+              "_id": "AAAAAEB92D1E5B96E403388",
+              "name": "name: string UNIQUE"
+            }
+          ]
+        },
+        {
+          "_type": "UMLClass",
+          "_id": "AAAAA74C641FC0DA94FC4A1",
+          "name": "vehicles",
+          "attributes": [
+            {
+              "_type": "UMLAttribute",
+              "_id": "AAAAAF44D4201AB4646BE9A",
+              "name": "id: int PK"
+            },
+            {
+              "_type": "UMLAttribute",
+              "_id": "AAAAAAB9F98035F444F6896",
+              "name": "name: string"
+            },
+            {
+              "_type": "UMLAttribute",
+              "_id": "AAAAAEE480372879B429A95",
+              "name": "brand: string"
+            },
+            {
+              "_type": "UMLAttribute",
+              "_id": "AAAAA0798D52A614C4DBD9D",
+              "name": "model: string"
+            },
+            {
+              "_type": "UMLAttribute",
+              "_id": "AAAAAD17200008BA64F54B5",
+              "name": "year: int"
+            },
+            {
+              "_type": "UMLAttribute",
+              "_id": "AAAAA9F09678D9F11435C80",
+              "name": "transmission: enum(automatic,manual)"
+            },
+            {
+              "_type": "UMLAttribute",
+              "_id": "AAAAAD482FDAB234C4B11AF",
+              "name": "fuelType: enum(petrol,diesel,electric,hybrid)"
+            },
+            {
+              "_type": "UMLAttribute",
+              "_id": "AAAAA38B2C8D3F93943D188",
+              "name": "dailyPrice: decimal"
+            },
+            {
+              "_type": "UMLAttribute",
+              "_id": "AAAAAB276E265278C49A98A",
+              "name": "availabilityStatus: enum(available,unavailable)"
+            },
+            {
+              "_type": "UMLAttribute",
+              "_id": "AAAAA11FA3B7A0E62456DB0",
+              "name": "categoryId: int FK"
+            },
+            {
+              "_type": "UMLAttribute",
+              "_id": "AAAAAB9B3A3839D104A4382",
+              "name": "managerId: int FK"
+            }
+          ]
+        },
+        {
+          "_type": "UMLClass",
+          "_id": "AAAAA9480C29231314783B6",
+          "name": "rental_requests",
+          "attributes": [
+            {
+              "_type": "UMLAttribute",
+              "_id": "AAAAABABA49694A274C199F",
+              "name": "id: int PK"
+            },
+            {
+              "_type": "UMLAttribute",
+              "_id": "AAAAADAE9348AFBF6427B96",
+              "name": "startDate: date"
+            },
+            {
+              "_type": "UMLAttribute",
+              "_id": "AAAAA83A8FA7EB6C44BF88B",
+              "name": "endDate: date"
+            },
+            {
+              "_type": "UMLAttribute",
+              "_id": "AAAAA5426B3B41C2A408C8A",
+              "name": "status: enum(pending,approved,rejected)"
+            },
+            {
+              "_type": "UMLAttribute",
+              "_id": "AAAAADDAAC022D57D481797",
+              "name": "customerId: int FK"
+            },
+            {
+              "_type": "UMLAttribute",
+              "_id": "AAAAA8C732C298AD2424C9B",
+              "name": "vehicleId: int FK"
+            },
+            {
+              "_type": "UMLAttribute",
+              "_id": "AAAAA7338428D27E443618A",
+              "name": "reviewedBy: int FK"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_type": "UMLModel",
+      "_id": "AAAAA48A73A5922464E33A1",
+      "_parent": {
+        "$ref": "AAAAA2C0CEC881F1D4F2FB6"
+      },
+      "name": "Model",
+      "ownedElements": [
+        {
+          "_type": "UMLActor",
+          "_id": "AAAAA8F86C3152F46434685",
+          "name": "Admin"
+        },
+        {
+          "_type": "UMLActor",
+          "_id": "AAAAAED6976B81B3B4C0CBA",
+          "name": "Vehicle Manager"
+        },
+        {
+          "_type": "UMLActor",
+          "_id": "AAAAAA08EAE712CB241E2B7",
+          "name": "Customer"
+        },
+        {
+          "_type": "UMLUseCase",
+          "_id": "AAAAAD2235EC10EE840498A",
+          "name": "Manage Users"
+        },
+        {
+          "_type": "UMLUseCase",
+          "_id": "AAAAA83DC114FE4F6443CB9",
+          "name": "Manage All Vehicles"
+        },
+        {
+          "_type": "UMLUseCase",
+          "_id": "AAAAAC9D56A9BDA464ED0BC",
+          "name": "Approve / Reject Requests"
+        },
+        {
+          "_type": "UMLUseCase",
+          "_id": "AAAAA867C63A9512D4FD392",
+          "name": "View Admin Dashboard"
+        },
+        {
+          "_type": "UMLUseCase",
+          "_id": "AAAAA9C09DCEE966F4EE389",
+          "name": "Manage Own Vehicles"
+        },
+        {
+          "_type": "UMLUseCase",
+          "_id": "AAAAA6D02635E977D4971AC",
+          "name": "Upload Vehicle Images"
+        },
+        {
+          "_type": "UMLUseCase",
+          "_id": "AAAAAEE04D558054A458B8F",
+          "name": "View Fleet Requests"
+        },
+        {
+          "_type": "UMLUseCase",
+          "_id": "AAAAA5703B4F7ED9849CD82",
+          "name": "Register / Login"
+        },
+        {
+          "_type": "UMLUseCase",
+          "_id": "AAAAAD32D9F99A3DF45518C",
+          "name": "Browse & Search Vehicles"
+        },
+        {
+          "_type": "UMLUseCase",
+          "_id": "AAAAAAA5B41AB90F34A8786",
+          "name": "Submit Rental Request"
+        },
+        {
+          "_type": "UMLUseCase",
+          "_id": "AAAAAA1B325E6C0EA4E9499",
+          "name": "View Own Requests"
+        }
+      ]
+    },
+    {
+      "_type": "UMLModel",
+      "_id": "AAAAADE91433016FB4A9C91",
+      "_parent": {
+        "$ref": "AAAAA2C0CEC881F1D4F2FB6"
+      },
+      "name": "Model",
+      "ownedElements": [
+        {
+          "_type": "UMLActivity",
+          "_id": "AAAAA579463A34A9C4C08A5",
+          "name": "Rental Lifecycle Activity",
+          "nodes": [
+            {
+              "_type": "UMLInitialNode",
+              "_id": "AAAAA094505920D2A48049E",
+              "name": "Start"
+            },
+            {
+              "_type": "UMLAction",
+              "_id": "AAAAA3F16DB27D43B4B749C",
+              "name": "Select Vehicle & Dates"
+            },
+            {
+              "_type": "UMLDecisionNode",
+              "_id": "AAAAA64BE307843C9462B82",
+              "name": "Client Validation"
+            },
+            {
+              "_type": "UMLAction",
+              "_id": "AAAAACE882AF51AD4416AA7",
+              "name": "POST /api/requests"
+            },
+            {
+              "_type": "UMLDecisionNode",
+              "_id": "AAAAAC82053BDD7C74986AE",
+              "name": "Date Overlap Check"
+            },
+            {
+              "_type": "UMLAction",
+              "_id": "AAAAAE8F07B3B11FE4EA787",
+              "name": "Create Request (status=pending)"
+            },
+            {
+              "_type": "UMLAction",
+              "_id": "AAAAA731205DF14394250AA",
+              "name": "Admin Review"
+            },
+            {
+              "_type": "UMLDecisionNode",
+              "_id": "AAAAA214A9D038AFE47BD93",
+              "name": "Approval Re-check Overlap"
+            },
+            {
+              "_type": "UMLAction",
+              "_id": "AAAAA3CF3804AD72941DF86",
+              "name": "Status -> approved"
+            },
+            {
+              "_type": "UMLAction",
+              "_id": "AAAAA77A44C8DBB3C42719C",
+              "name": "Status -> rejected"
+            },
+            {
+              "_type": "UMLActivityFinalNode",
+              "_id": "AAAAAE75121F6D8584E07B5",
+              "name": "End"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_type": "UMLModel",
+      "_id": "AAAAAA88A24A4F89F4007AB",
+      "_parent": {
+        "$ref": "AAAAA2C0CEC881F1D4F2FB6"
+      },
+      "name": "Model",
+      "ownedElements": [
+        {
+          "_type": "UMLInteraction",
+          "_id": "AAAAA94AD45B33DAC4547B7",
+          "name": "User Login Sequence",
+          "lifelines": [
+            {
+              "_type": "UMLLifeline",
+              "_id": "AAAAA8A19FBDD246A423596",
+              "name": "User"
+            },
+            {
+              "_type": "UMLLifeline",
+              "_id": "AAAAAACEE3C3A806240BA95",
+              "name": "React Client"
+            },
+            {
+              "_type": "UMLLifeline",
+              "_id": "AAAAA457E46BC413A424885",
+              "name": "Express Server"
+            },
+            {
+              "_type": "UMLLifeline",
+              "_id": "AAAAACEB81FDD9DD942CD89",
+              "name": "Auth Controller"
+            },
+            {
+              "_type": "UMLLifeline",
+              "_id": "AAAAA976A7333A36140D993",
+              "name": "Database"
+            }
+          ],
+          "messages": [
+            {
+              "_type": "UMLMessage",
+              "_id": "AAAAAD4EAE2F7BBD345E78F",
+              "name": "Submit Login Form (email, password)"
+            },
+            {
+              "_type": "UMLMessage",
+              "_id": "AAAAACDD624FFEB6B4D42BF",
+              "name": "POST /api/auth/login"
+            },
+            {
+              "_type": "UMLMessage",
+              "_id": "AAAAA58439C2D376347418A",
+              "name": "User.findOne({where:{email}})"
+            },
+            {
+              "_type": "UMLMessage",
+              "_id": "AAAAA0648D81D8AE04408AE",
+              "name": "bcrypt.compare(password, hash)"
+            },
+            {
+              "_type": "UMLMessage",
+              "_id": "AAAAAA90DF4CBE10C4729A4",
+              "name": "jwt.sign({id, role})"
+            },
+            {
+              "_type": "UMLMessage",
+              "_id": "AAAAA7E0702AA04104FA9A6",
+              "name": "200 OK {user, token}"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_type": "UMLModel",
+      "_id": "AAAAA10543A0EDBB0407BA9",
+      "_parent": {
+        "$ref": "AAAAA2C0CEC881F1D4F2FB6"
+      },
+      "name": "Model",
+      "ownedElements": [
+        {
+          "_type": "UMLInteraction",
+          "_id": "AAAAA52CCD07CF3ED483C88",
+          "name": "Rental Request Sequence",
+          "lifelines": [
+            {
+              "_type": "UMLLifeline",
+              "_id": "AAAAAC21C650B8636429096",
+              "name": "Customer"
+            },
+            {
+              "_type": "UMLLifeline",
+              "_id": "AAAAAD88A75C8A2AD4304A9",
+              "name": "React Client"
+            },
+            {
+              "_type": "UMLLifeline",
+              "_id": "AAAAA720BF680BD3641EFA8",
+              "name": "Express API"
+            },
+            {
+              "_type": "UMLLifeline",
+              "_id": "AAAAAAADC2691A5A0436B80",
+              "name": "Database"
+            },
+            {
+              "_type": "UMLLifeline",
+              "_id": "AAAAA9FD1F7F1C42F4A13B2",
+              "name": "Admin"
+            }
+          ],
+          "messages": [
+            {
+              "_type": "UMLMessage",
+              "_id": "AAAAA5F946FE638E94F838B",
+              "name": "Request Rental (startDate, endDate)"
+            },
+            {
+              "_type": "UMLMessage",
+              "_id": "AAAAA33922872295C414A83",
+              "name": "POST /api/requests"
+            },
+            {
+              "_type": "UMLMessage",
+              "_id": "AAAAA9E6FF76F9215461BBE",
+              "name": "Check date overlap"
+            },
+            {
+              "_type": "UMLMessage",
+              "_id": "AAAAAD2D476D55A124233A1",
+              "name": "Create request (status=pending)"
+            },
+            {
+              "_type": "UMLMessage",
+              "_id": "AAAAA36F292F1E3F94E52A0",
+              "name": "PATCH /api/requests/:id/approve"
+            },
+            {
+              "_type": "UMLMessage",
+              "_id": "AAAAA106C527A3537457EAA",
+              "name": "Re-check overlap & update status=approved"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_type": "UMLModel",
+      "_id": "AAAAAB62A6BC3395B45209C",
+      "_parent": {
+        "$ref": "AAAAA2C0CEC881F1D4F2FB6"
+      },
+      "name": "Model",
+      "ownedElements": [
+        {
+          "_type": "UMLPackage",
+          "_id": "AAAAAB08FC499068146F2BD",
+          "name": "CRUD Request Layers",
+          "ownedElements": [
+            {
+              "_type": "UMLComponent",
+              "_id": "AAAAA92C9957E7B12412DA7",
+              "name": "UI Component"
+            },
+            {
+              "_type": "UMLComponent",
+              "_id": "AAAAABDF1E34C478C4A9DA3",
+              "name": "API Service (Axios)"
+            },
+            {
+              "_type": "UMLComponent",
+              "_id": "AAAAA57DE55040EA44A1896",
+              "name": "Route Handler"
+            },
+            {
+              "_type": "UMLComponent",
+              "_id": "AAAAA7ABA90731FA24C1BB9",
+              "name": "Middleware Chain"
+            },
+            {
+              "_type": "UMLComponent",
+              "_id": "AAAAAC5AA74F584A74F7284",
+              "name": "Controller"
+            },
+            {
+              "_type": "UMLComponent",
+              "_id": "AAAAA929AEE05FEB343428D",
+              "name": "Sequelize Model"
+            },
+            {
+              "_type": "UMLComponent",
+              "_id": "AAAAAB5AF110699D84D01AF",
+              "name": "Database"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_type": "UMLModel",
+      "_id": "AAAAAF53F6BA5A8CD438EBD",
+      "_parent": {
+        "$ref": "AAAAA2C0CEC881F1D4F2FB6"
+      },
+      "name": "Model",
+      "ownedElements": [
+        {
+          "_type": "UMLActivity",
+          "_id": "AAAAAC4ACE60F857A429FA7",
+          "name": "Authentication Flow Activity",
+          "nodes": [
+            {
+              "_type": "UMLInitialNode",
+              "_id": "AAAAAFCBC9BBA5D2443F4A2",
+              "name": "App Load"
+            },
+            {
+              "_type": "UMLDecisionNode",
+              "_id": "AAAAAE090C51B6A1F4971B6",
+              "name": "Token in localStorage?"
+            },
+            {
+              "_type": "UMLAction",
+              "_id": "AAAAA4D154F7B4AE8476AB1",
+              "name": "GET /api/auth/me"
+            },
+            {
+              "_type": "UMLDecisionNode",
+              "_id": "AAAAA6B2E47DAC38C45789B",
+              "name": "Token Valid?"
+            },
+            {
+              "_type": "UMLAction",
+              "_id": "AAAAA8302B026B92E49BDA8",
+              "name": "Hydrate AuthContext User"
+            },
+            {
+              "_type": "UMLAction",
+              "_id": "AAAAAC633F0E05F86432DA1",
+              "name": "Clear Token & Redirect /login"
+            },
+            {
+              "_type": "UMLAction",
+              "_id": "AAAAABD8449C1D75B462AB3",
+              "name": "Attach Bearer Token (Axios Interceptor)"
+            },
+            {
+              "_type": "UMLAction",
+              "_id": "AAAAA9C0BF9D2ACAF4F70A3",
+              "name": "Catch 401 -> Auto Logout"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_type": "UMLModel",
+      "_id": "AAAAA056E03BAB4364EA990",
+      "_parent": {
+        "$ref": "AAAAA2C0CEC881F1D4F2FB6"
+      },
+      "name": "Model",
+      "ownedElements": [
+        {
+          "_type": "UMLClass",
+          "_id": "AAAAAB9A221B4644B41D79F",
+          "name": "App",
+          "operations": [
+            {
+              "_type": "UMLOperation",
+              "_id": "AAAAA67B95139C6B84282AE",
+              "name": "renders BrowserRouter"
+            }
+          ]
+        },
+        {
+          "_type": "UMLClass",
+          "_id": "AAAAA89AE1581BEF14CCEA4",
+          "name": "AuthProvider (Context)"
+        },
+        {
+          "_type": "UMLClass",
+          "_id": "AAAAA66FE7C288D75494A8E",
+          "name": "Navbar"
+        },
+        {
+          "_type": "UMLClass",
+          "_id": "AAAAA35F8A9952ADF4F44A3",
+          "name": "Sidebar"
+        },
+        {
+          "_type": "UMLClass",
+          "_id": "AAAAA91A091444CFE488DB3",
+          "name": "AppRoutes"
+        },
+        {
+          "_type": "UMLClass",
+          "_id": "AAAAAE139D1420E2745F086",
+          "name": "ProtectedRoute"
+        },
+        {
+          "_type": "UMLClass",
+          "_id": "AAAAABCF2E5D5DD45441182",
+          "name": "Home"
+        },
+        {
+          "_type": "UMLClass",
+          "_id": "AAAAAB9C82D943A1443089D",
+          "name": "VehicleList"
+        },
+        {
+          "_type": "UMLClass",
+          "_id": "AAAAA6F4D143CCC0E4C5191",
+          "name": "VehicleDetail"
+        },
+        {
+          "_type": "UMLClass",
+          "_id": "AAAAA2C705DDA05EC40788D",
+          "name": "AdminOverview"
+        },
+        {
+          "_type": "UMLClass",
+          "_id": "AAAAAA323078DA077424695",
+          "name": "AdminUsers"
+        },
+        {
+          "_type": "UMLClass",
+          "_id": "AAAAAACD6E8F9FE674ED291",
+          "name": "AdminVehicles"
+        },
+        {
+          "_type": "UMLClass",
+          "_id": "AAAAABD8D31F0D57045F1B7",
+          "name": "AdminRequests"
+        },
+        {
+          "_type": "UMLClass",
+          "_id": "AAAAADF6D429507394A9E91",
+          "name": "VehicleCard"
+        },
+        {
+          "_type": "UMLClass",
+          "_id": "AAAAA46ECC5DC7A614160AF",
+          "name": "StatCard"
+        }
+      ]
+    },
+    {
+      "_type": "UMLModel",
+      "_id": "AAAAA326BA06D35DC4C849C",
+      "_parent": {
+        "$ref": "AAAAA2C0CEC881F1D4F2FB6"
+      },
+      "name": "Model",
+      "ownedElements": [
+        {
+          "_type": "UMLPackage",
+          "_id": "AAAAA521CC40295544F6392",
+          "name": "server/",
+          "ownedElements": [
+            {
+              "_type": "UMLPackage",
+              "_id": "AAAAAE5DD6FDA1C14412AA8",
+              "name": "config/"
+            },
+            {
+              "_type": "UMLPackage",
+              "_id": "AAAAAC5D184EA809E464DA5",
+              "name": "models/"
+            },
+            {
+              "_type": "UMLPackage",
+              "_id": "AAAAA5E6B5B3C2F0148828F",
+              "name": "seeders/"
+            },
+            {
+              "_type": "UMLPackage",
+              "_id": "AAAAAD386428EF03840F5A8",
+              "name": "routes/"
+            },
+            {
+              "_type": "UMLPackage",
+              "_id": "AAAAAC287595D9E3F49ABA8",
+              "name": "controllers/"
+            },
+            {
+              "_type": "UMLPackage",
+              "_id": "AAAAAAB68D1F02F5F438EB2",
+              "name": "middleware/"
+            },
+            {
+              "_type": "UMLPackage",
+              "_id": "AAAAA4BD9AC7EB1724DC6B0",
+              "name": "utils/"
+            },
+            {
+              "_type": "UMLPackage",
+              "_id": "AAAAA3BC67745875346669B",
+              "name": "uploads/"
+            }
+          ]
+        },
+        {
+          "_type": "UMLPackage",
+          "_id": "AAAAAFBFF890AB32D41ABAF",
+          "name": "client/",
+          "ownedElements": [
+            {
+              "_type": "UMLPackage",
+              "_id": "AAAAA2DA8CF95041B488DA9",
+              "name": "src/components/"
+            },
+            {
+              "_type": "UMLPackage",
+              "_id": "AAAAAC253897D0FA24315BD",
+              "name": "src/pages/"
+            },
+            {
+              "_type": "UMLPackage",
+              "_id": "AAAAA504938F94D83478795",
+              "name": "src/context/"
+            },
+            {
+              "_type": "UMLPackage",
+              "_id": "AAAAA7C6261B9A9AB4F98BF",
+              "name": "src/services/"
+            },
+            {
+              "_type": "UMLPackage",
+              "_id": "AAAAA2883D2CE21D54ACE8A",
+              "name": "src/routes/"
+            }
+          ]
+        },
+        {
+          "_type": "UMLPackage",
+          "_id": "AAAAA8EF2A5A230704E6EAD",
+          "name": "docs/",
+          "ownedElements": [
+            {
+              "_type": "UMLPackage",
+              "_id": "AAAAA8F31E852A909414FA1",
+              "name": "report/"
+            },
+            {
+              "_type": "UMLPackage",
+              "_id": "AAAAA40F8C8A3779D4EA08A",
+              "name": "diagrams/"
+            },
+            {
+              "_type": "UMLPackage",
+              "_id": "AAAAAEB3463C583434D48A4",
+              "name": "obsidian-vault/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_type": "UMLModel",
+      "_id": "AAAAA32032256A5BE434083",
+      "_parent": {
+        "$ref": "AAAAA2C0CEC881F1D4F2FB6"
+      },
+      "name": "Model",
+      "ownedElements": [
+        {
+          "_type": "UMLNode",
+          "_id": "AAAAA2BB9D3B49CA04C04A7",
+          "name": "Client Browser",
+          "ownedElements": [
+            {
+              "_type": "UMLArtifact",
+              "_id": "AAAAA5DD5A01966C848D4B3",
+              "name": "React SPA Bundle"
+            }
+          ]
+        },
+        {
+          "_type": "UMLNode",
+          "_id": "AAAAA053182FED35C4E7CB7",
+          "name": "Reverse Proxy (Nginx)",
+          "ownedElements": [
+            {
+              "_type": "UMLArtifact",
+              "_id": "AAAAA7014FD18F7ED43AB82",
+              "name": "SSL / Static Proxy / API Route Proxy"
+            }
+          ]
+        },
+        {
+          "_type": "UMLNode",
+          "_id": "AAAAA913DC2BE9B144727AC",
+          "name": "Application Server",
+          "ownedElements": [
+            {
+              "_type": "UMLArtifact",
+              "_id": "AAAAA249A457EA43B4E61B5",
+              "name": "Node.js / Express App (PM2)"
+            }
+          ]
+        },
+        {
+          "_type": "UMLNode",
+          "_id": "AAAAAD88A86220BF9418499",
+          "name": "Database Server",
+          "ownedElements": [
+            {
+              "_type": "UMLArtifact",
+              "_id": "AAAAA9B59D8E949AA45ADA6",
+              "name": "PostgreSQL Database"
+            }
+          ]
+        },
+        {
+          "_type": "UMLNode",
+          "_id": "AAAAAB01E7D95F7C84FFCB6",
+          "name": "Cloud Storage",
+          "ownedElements": [
+            {
+              "_type": "UMLArtifact",
+              "_id": "AAAAAA5F90CF5C7CE456282",
+              "name": "AWS S3 / Cloudinary Bucket"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

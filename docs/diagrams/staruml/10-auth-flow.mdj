@@ -1,0 +1,64 @@
+{
+  "_type": "Project",
+  "_id": "AAAAACD83C074042B435DB2",
+  "name": "10 Authentication Flow",
+  "ownedElements": [
+    {
+      "_type": "UMLModel",
+      "_id": "AAAAAA328FDFB8F3E4C5397",
+      "_parent": {
+        "$ref": "AAAAACD83C074042B435DB2"
+      },
+      "name": "Model",
+      "ownedElements": [
+        {
+          "_type": "UMLActivity",
+          "_id": "AAAAA488C699C811D4607B0",
+          "name": "Authentication Flow Activity",
+          "nodes": [
+            {
+              "_type": "UMLInitialNode",
+              "_id": "AAAAAD4FC55E96BF448A295",
+              "name": "App Load"
+            },
+            {
+              "_type": "UMLDecisionNode",
+              "_id": "AAAAA8858A34356F54406A9",
+              "name": "Token in localStorage?"
+            },
+            {
+              "_type": "UMLAction",
+              "_id": "AAAAA8F73609EB8624308B8",
+              "name": "GET /api/auth/me"
+            },
+            {
+              "_type": "UMLDecisionNode",
+              "_id": "AAAAA14EB0E595CE94B409D",
+              "name": "Token Valid?"
+            },
+            {
+              "_type": "UMLAction",
+              "_id": "AAAAAC8672AEF27A6412ABE",
+              "name": "Hydrate AuthContext User"
+            },
+            {
+              "_type": "UMLAction",
+              "_id": "AAAAA52C7E0F5D9B84740BE",
+              "name": "Clear Token & Redirect /login"
+            },
+            {
+              "_type": "UMLAction",
+              "_id": "AAAAA7F4321E744194633AA",
+              "name": "Attach Bearer Token (Axios Interceptor)"
+            },
+            {
+              "_type": "UMLAction",
+              "_id": "AAAAA6B99AF3DAF984DA8B0",
+              "name": "Catch 401 -> Auto Logout"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
